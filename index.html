@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☕ My Coffee Shop</h1>
+        <p>Fresh Coffee, Happy Moments!</p>
+    </header>
+
+    <main>
+        <h2>Our Coffee Menu</h2>
+
+        <div class="menu">
+
+            <div class="item">
+                <h3>Espresso</h3>
+                <p>Rs. 250</p>
+                <button onclick="addToCart('Espresso', 250)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="item">
+                <h3>Cappuccino</h3>
+                <p>Rs. 350</p>
+                <button onclick="addToCart('Cappuccino', 350)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="item">
+                <h3>Latte</h3>
+                <p>Rs. 400</p>
+                <button onclick="addToCart('Latte', 400)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <h2>Your Shopping Cart</h2>
+
+        <ul id="cart"></ul>
+
+        <h3>Total: Rs. <span id="total">0</span></h3>
+
+        <button onclick="checkout()">Place Order</button>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Coffee Shop</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

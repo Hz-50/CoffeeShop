@@ -1,0 +1,57 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #59351c;
+    color: white;
+    padding: 25px;
+}
+
+main {
+    padding: 30px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.item {
+    background-color: white;
+    padding: 20px;
+    width: 180px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+button {
+    background-color: #754321;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a66b3f;
+}
+
+#cart {
+    list-style: none;
+    padding: 0;
+}
+
+footer {
+    background-color: #59351c;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
